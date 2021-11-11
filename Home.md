@@ -8,7 +8,7 @@ Here is a small step-by-step on how to handle pulling, commiting, pushing and me
 1. Code away to your heart's content
 1. Add the files you have changed.  Quick way is `git add .`
 1. Commit your changes, here it may be a good idea to check the branch again, just to be sure. Do a `git status` follow by a `git commit -m "message"` (try to be specific here and explain what this commit does, rather make multiple commits with small changes and specific message than one big commit)
-1. Push your changes to GitHub on your own branch using `git push`
+1. Push your changes to GitHub on your own branch using `git push` (Here git may tell you to first set your upstream origin. Enter the command suggested by git to do so. This will only happen the first time)
 1. Now head over to GitHub and click on the Pull requests tab. Here you should get a notification that there has been changes to a branch. Click the green button to make a pull request from this branch.
 1. Here you can add comments, and if you want someone in particular to review the code you can add that in the menu to the right. Otherwise just make sure you are targeting the main branch and create the pull request. Someone will then review it and merge it if there is no conflict.
 
